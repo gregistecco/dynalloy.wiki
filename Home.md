@@ -12,3 +12,6 @@ translation.
 Options -> DynAlloy Quantifier Free translation: No
 
 **Now search for new instances!**
+
+
+## [Tutorial](https://www.youtube.com/watch?v=bQQ-xq79ucc)
